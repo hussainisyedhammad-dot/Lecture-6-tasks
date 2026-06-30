@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Syed Hammad Ullah Hussaini — Program Coordinator with 7+ years in educational program management, curriculum design, and teaching across Karachi's leading institutions." />
+<meta name="author" content="Syed Hammad Ullah Hussaini" />
+<title>Syed Hammad Ullah Hussaini | Program Coordinator Portfolio</title>
+<style>
+  :root{
+    --bg:#f5f5f1;
+    --surface:#ffffff;
+    --surface-2:#ededE8;
+    --ink:#111312;
+    --ink-2:#252826;
+    --muted:#646b66;
+    --line:#d7d9d2;
+    --line-strong:#a9aea6;
+    --accent:#21463f;
+    --accent-2:#6e5335;
+    --accent-soft:#e7ece8;
+    --dark:#101412;
+    --radius:18px;
+    --shadow:0 24px 70px rgba(16,20,18,.10);
+    --sans:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    --mono:"SF Mono","Cascadia Code","IBM Plex Mono",Consolas,monospace;
+    --serif:"Source Serif 4",Georgia,"Iowan Old Style","Times New Roman",serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+
+  /* NAV */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(245,245,241,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);}
+  .nav-inner{height:72px;display:flex;justify-content:space-between;align-items:center;gap:1rem;}
+  .container{width:min(1100px,calc(100% - 40px));margin:0 auto;}
+  .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;}
+  .mark{width:40px;height:40px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;letter-spacing:-.05em;font-size:1rem;}
+  .brand span{display:block;line-height:1.1;}
+  .brand strong{font-size:.94rem;letter-spacing:-.02em;}
+  .brand small{font-family:var(--mono);font-size:.63rem;color:var(--muted);letter-spacing:.09em;text-transform:uppercase;}
+  .links{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:flex-end;}
+  .links a{font-family:var(--mono);font-size:.70rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);transition:color .15s;}
+  .links a:hover{color:var(--ink);}
+  .btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;border:1px solid var(--line-strong);background:transparent;cursor:pointer;transition:transform .16s,border-color .16s,background .16s;}
+  .btn:hover{transform:translateY(-1px);border-color:var(--ink);background:#fff;}
+  .btn-primary{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 12px 26px rgba(16,19,18,.16);}
+  .btn-primary:hover{background:var(--accent);border-color:var(--accent);}
+  .btn-small{padding:.52rem .78rem;font-size:.82rem;}
+
+  /* HERO */
+  .hero{padding:88px 0 56px;border-bottom:1px solid var(--line);}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) 370px;gap:50px;align-items:start;}
+  .eyebrow{font-family:var(--mono);font-size:.70rem;text-transform:uppercase;letter-spacing:.13em;color:var(--accent-2);margin:0 0 1rem;}
+  h1{font-family:var(--serif);font-size:clamp(3rem,7.5vw,6.5rem);line-height:.92;letter-spacing:-.06em;margin:0 0 1.2rem;}
+  .headline{font-size:clamp(1.15rem,2.1vw,1.55rem);line-height:1.35;max-width:820px;color:var(--ink-2);margin:0 0 1rem;font-weight:650;letter-spacing:-.025em;}
+  .intro{font-size:1.03rem;max-width:760px;color:var(--muted);margin:0 0 1rem;}
+  .hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin:1.6rem 0 0;}
+
+  .signal-row{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2rem;max-width:840px;}
+  .signal{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:1rem;}
+  .signal b{display:block;font-family:var(--mono);font-size:1.22rem;color:var(--accent);line-height:1.1;}
+  .signal span{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;margin-top:.3rem;}
+
+  .snapshot{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);}
+  .snapshot-header{display:flex;align-items:center;justify-content:space-between;gap:.7rem;border-bottom:1px solid var(--line);padding-bottom:1rem;margin-bottom:1rem;}
+  .status{display:inline-flex;align-items:center;gap:.45rem;font-family:var(--mono);font-size:.70rem;text-transform:uppercase;letter-spacing:.07em;color:var(--accent);}
+  .status i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block;}
+  .snapshot h2{font-family:var(--serif);font-size:1.55rem;line-height:1.15;margin:.2rem 0 .6rem;letter-spacing:-.03em;}
+  .snapshot p{color:var(--muted);font-size:.93rem;margin:.5rem 0;}
+  .mini-list{display:grid;gap:.6rem;margin-top:1rem;}
+  .mini-item{display:flex;gap:.6rem;align-items:flex-start;border-top:1px solid var(--line);padding-top:.7rem;}
+  .mini-item b{font-size:.86rem;min-width:86px;}
+  .mini-item span{font-size:.86rem;color:var(--muted);}
+
+  /* SECTIONS */
+  section{padding:72px 0;border-bottom:1px solid var(--line);}
+  .section-head{display:grid;grid-template-columns:300px 1fr;gap:42px;align-items:start;margin-bottom:32px;}
+  .section-head h2{font-family:var(--serif);font-size:clamp(1.9rem,3.8vw,3rem);line-height:1;letter-spacing:-.055em;margin:0;}
+  .section-head p{margin:.25rem 0 0;color:var(--muted);max-width:720px;font-size:1rem;}
+
+  /* CARDS */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:0 10px 35px rgba(17,19,18,.04);}
+  .card h3{margin:0 0 .55rem;font-size:1.03rem;letter-spacing:-.025em;}
+  .card p{margin:.45rem 0;color:var(--muted);font-size:.94rem;}
+  .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem;}
+  .tags span{font-family:var(--mono);font-size:.63rem;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--line-strong);border-radius:999px;padding:.25rem .52rem;color:var(--muted);background:#fff;}
+
+  /* EXPERIENCE */
+  .case{display:grid;grid-template-columns:280px 1fr;gap:1rem;border-top:1px solid var(--line);padding:1.5rem 0;}
+  .case:first-child{border-top:none;padding-top:0;}
+  .case-kicker{font-family:var(--mono);font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-2);}
+  .case h3{margin:.32rem 0 .28rem;font-size:1.22rem;letter-spacing:-.03em;}
+  .case p{margin:.38rem 0;color:var(--muted);}
+  .case ul{margin:.5rem 0 0;padding-left:1rem;color:var(--muted);font-size:.93rem;}
+  .case ul li{margin:.3rem 0;}
+
+  /* SKILLS GRID */
+  .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+  .skill-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;overflow:hidden;}
+  .skill-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--accent);opacity:.8;}
+  .skill-card small{font-family:var(--mono);font-size:.63rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-2);}
+  .skill-card h3{font-size:1.1rem;letter-spacing:-.03em;margin:.4rem 0 .5rem;}
+  .skill-card ul{margin:.6rem 0 0;padding-left:1rem;color:var(--muted);font-size:.91rem;}
+  .skill-card ul li{margin:.28rem 0;}
+
+  /* CERTIFICATIONS */
+  .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+  .cert{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.15rem;}
+  .cert b{display:block;font-size:.97rem;letter-spacing:-.02em;margin-bottom:.3rem;}
+  .cert p{margin:0;color:var(--muted);font-size:.85rem;}
+
+  /* PROOF */
+  .proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+  .proof{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.15rem;}
+  .proof b{display:block;font-size:1.05rem;letter-spacing:-.02em;}
+  .proof p{margin:.45rem 0 0;color:var(--muted);font-size:.9rem;}
+
+  /* CONTACT */
+  .contact-section{background:var(--dark);color:#fff;border-bottom:none;}
+  .contact-section .section-head h2,.contact-section .section-head p{color:#fff;}
+  .contact-section .section-head p{color:rgba(255,255,255,.68);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+  .contact-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:1.1rem;text-decoration:none;color:#fff;display:block;transition:background .15s;}
+  .contact-card:hover{background:rgba(255,255,255,.09);}
+  .contact-card small{font-family:var(--mono);font-size:.63rem;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.52);}
+  .contact-card b{display:block;margin:.22rem 0 0;font-size:.97rem;word-break:break-word;}
+
+  footer{padding:22px 0;background:var(--dark);color:rgba(255,255,255,.45);font-family:var(--mono);font-size:.68rem;border-top:1px solid rgba(255,255,255,.1);}
+
+  @media(max-width:980px){
+    .hero-grid,.section-head,.case,.contact-grid{grid-template-columns:1fr;}
+    .signal-row{grid-template-columns:repeat(2,1fr);}
+    .skill-grid,.cert-grid,.proof-grid,.two-col{grid-template-columns:1fr 1fr;}
+    .snapshot{max-width:600px;}
+  }
+  @media(max-width:650px){
+    .nav-inner{height:auto;padding:1rem 0;align-items:flex-start;}
+    .links .btn-small{display:none;}
+    .hero{padding:54px 0 36px;}
+    section{padding:50px 0;}
+    .signal-row,.skill-grid,.cert-grid,.proof-grid,.two-col{grid-template-columns:1fr;}
+    h1{font-size:3.2rem;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#">
+      <div class="mark">SH</div>
+      <span>
+        <strong>Syed Hammad Ullah Hussaini</strong>
+        <small>Program Coordinator</small>
+      </span>
+    </a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary btn-small" href="mailto:hussaini.syedhammad@gmail.com">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Program Coordinator · Karachi, Pakistan</p>
+        <h1>Syed<br>Hammad<br>Hussaini</h1>
+        <p class="headline">7+ years building educational programs that organize, inspire, and deliver results.</p>
+        <p class="intro">I manage end-to-end educational programs — from curriculum coordination and event planning to teaching at secondary level and reporting outcomes to senior leadership. Currently open to Program Coordinator and educational leadership roles.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">View experience</a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+        <div class="signal-row">
+          <div class="signal"><b>7+</b><span>Years experience</span></div>
+          <div class="signal"><b>4</b><span>Organizations</span></div>
+          <div class="signal"><b>9</b><span>Certifications</span></div>
+          <div class="signal"><b>M.Ed</b><span>Masters education</span></div>
+        </div>
+      </div>
+
+      <div class="snapshot">
+        <div class="snapshot-header">
+          <span class="status"><i></i> Open to opportunities</span>
+          <span style="font-family:var(--mono);font-size:.65rem;color:var(--muted);text-transform:uppercase;">2026</span>
+        </div>
+        <h2>Program Coordinator</h2>
+        <p>Managing educational programs, coordinating curricular and extracurricular activities, and leading teams in Karachi's schools and academies.</p>
+        <div class="mini-list">
+          <div class="mini-item"><b>Location</b><span>North Nazimabad, Karachi</span></div>
+          <div class="mini-item"><b>Education</b><span>M.Ed — University of Karachi (2020–2023)</span></div>
+          <div class="mini-item"><b>Last role</b><span>Program Coordinator, Al Hamd Public Academy</span></div>
+          <div class="mini-item"><b>Subjects</b><span>English · Urdu · Islamiyat (Secondary)</span></div>
+          <div class="mini-item"><b>Tools</b><span>PowerPoint · Excel · Google Slides · Sheets</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container section-head">
+      <div><p class="eyebrow">Background</p><h2>Who I am.</h2></div>
+      <p>I have a background as a Program Coordinator, responsible at various levels of the organization for managing projects, monitoring operations, monitoring engagement, increasing transparency and delivering timely results. I combine organizational strength with classroom experience, giving me a grounded understanding of education from both the management and teaching perspectives.</p>
+    </div>
+    <div class="container two-col">
+      <div class="card">
+        <h3>Program management strength</h3>
+        <p>Experienced in planning and delivering educational programs end-to-end — from enrichment events and club activities to curriculum-aligned academic programs. I ensure initiatives are organized, well-communicated, and aligned with institutional goals.</p>
+        <div class="tags"><span>End-to-end delivery</span><span>Event planning</span><span>Program strategy</span></div>
+      </div>
+      <div class="card">
+        <h3>Classroom and curriculum expertise</h3>
+        <p>Beyond coordination, I have hands-on teaching experience in English, Urdu, and Islamiyat at secondary level. This gives me direct insight into student needs and curriculum alignment that makes my program designs more effective.</p>
+        <div class="tags"><span>Secondary teaching</span><span>Curriculum design</span><span>Student engagement</span></div>
+      </div>
+      <div class="card">
+        <h3>Data and reporting</h3>
+        <p>Skilled at using data and metrics to track program performance, identify improvements, and present clear outcomes to senior leadership. Proficient in Excel, Google Sheets, PowerPoint, and Google Slides for reporting and presentation.</p>
+        <div class="tags"><span>Metrics tracking</span><span>Leadership reporting</span><span>Excel & Sheets</span></div>
+      </div>
+      <div class="card">
+        <h3>Communication and leadership</h3>
+        <p>Excellent verbal and written communication skills developed through years of teaching, organizing events, and working with students, parents, and institutional leaders. Comfortable managing teams and coordinating across departments.</p>
+        <div class="tags"><span>Verbal communication</span><span>Written communication</span><span>Team coordination</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container section-head">
+      <div><p class="eyebrow">Work history</p><h2>7+ years across four institutions.</h2></div>
+      <p>My career spans educational program coordination and classroom teaching across four institutions in Karachi. Each role has built on the last — growing from media coordination at ERDC to managing full program cycles at Al Hamd Public Academy.</p>
+    </div>
+    <div class="container">
+
+      <div class="case">
+        <div>
+          <span class="case-kicker">2023 — 2024</span>
+          <h3>Program Coordinator</h3>
+          <p style="color:var(--muted);font-size:.93rem;">Al Hamd Public Academy · Karachi</p>
+          <div class="tags" style="margin-top:.8rem;"><span>Program management</span><span>Events</span><span>Extracurricular</span></div>
+        </div>
+        <div>
+          <p>Led the full cycle of educational program coordination — from planning and development through implementation and evaluation. Managed both academic and extracurricular activities ensuring alignment with school standards.</p>
+          <ul>
+            <li>Planned, developed, and implemented educational programs, enrichment activities, and special events.</li>
+            <li>Coordinated academic and extracurricular activities including clubs, sports, and special interest groups.</li>
+            <li>Ensured all programs aligned with school objectives and educational standards.</li>
+            <li>Developed and managed the overall program and activities pipeline end-to-end.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="case">
+        <div>
+          <span class="case-kicker">2021 — 2023</span>
+          <h3>Program Coordinator</h3>
+          <p style="color:var(--muted);font-size:.93rem;">Taqwa Schooling System · Karachi</p>
+          <div class="tags" style="margin-top:.8rem;"><span>Curricular programs</span><span>Teaching</span><span>Events</span></div>
+        </div>
+        <div>
+          <p>Managed curricular and non-curricular programs while also fulfilling an active teaching role in the secondary section. Combined coordination responsibilities with direct classroom delivery.</p>
+          <ul>
+            <li>Organized curricular and non-curricular programs and events across the institution.</li>
+            <li>Taught English and Urdu to secondary-level classes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="case">
+        <div>
+          <span class="case-kicker">2018 — 2021</span>
+          <h3>Program Coordinator</h3>
+          <p style="color:var(--muted);font-size:.93rem;">The Enlightening Grammar School · Karachi</p>
+          <div class="tags" style="margin-top:.8rem;"><span>Curricular programs</span><span>Teaching</span><span>Secondary</span></div>
+        </div>
+        <div>
+          <p>Took on a dual role of program coordination and subject teaching, developing the organizational and communication skills that underpin my work today. Managed both program planning and active classroom delivery.</p>
+          <ul>
+            <li>Organized curricular and non-curricular programs and events.</li>
+            <li>Taught English and Islamiyat to secondary-level classes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="case">
+        <div>
+          <span class="case-kicker">2017 — 2018</span>
+          <h3>Video Coordinator</h3>
+          <p style="color:var(--muted);font-size:.93rem;">Educational Resource Development Centre (ERDC) · Karachi</p>
+          <div class="tags" style="margin-top:.8rem;"><span>Media coordination</span><span>Video editing</span><span>ERDC programs</span></div>
+        </div>
+        <div>
+          <p>Started my professional journey at ERDC, coordinating educational media production and video editing for institutional programs. This early role built my foundation in education, professional communication, and structured delivery.</p>
+          <ul>
+            <li>Coordinated collection and video recording of ERDC educational programs.</li>
+            <li>Performed video editing and educational media production.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container section-head">
+      <div><p class="eyebrow">Capabilities</p><h2>What I bring to every role.</h2></div>
+      <p>My skills span program management, teaching, tools, and communication — making me effective at both the strategic and operational levels of educational coordination.</p>
+    </div>
+    <div class="container skill-grid">
+      <div class="skill-card">
+        <small>Core competency</small>
+        <h3>Program Management</h3>
+        <ul>
+          <li>End-to-end program planning and delivery</li>
+          <li>Curricular and extracurricular coordination</li>
+          <li>Event organization and special activities</li>
+          <li>Owning program strategy and outcomes</li>
+        </ul>
+        <div class="tags"><span>Planning</span><span>Delivery</span><span>Events</span><span>Strategy</span></div>
+      </div>
+      <div class="skill-card">
+        <small>Teaching experience</small>
+        <h3>Classroom & Curriculum</h3>
+        <ul>
+          <li>Teaching English, Urdu, and Islamiyat</li>
+          <li>Secondary-level student engagement</li>
+          <li>Curriculum alignment with standards</li>
+          <li>Designing subject-appropriate learning</li>
+        </ul>
+        <div class="tags"><span>English</span><span>Urdu</span><span>Islamiyat</span><span>Secondary</span></div>
+      </div>
+      <div class="skill-card">
+        <small>Reporting & tools</small>
+        <h3>Presentation & Data</h3>
+        <ul>
+          <li>PowerPoint and Google Slides</li>
+          <li>Excel and Google Sheets</li>
+          <li>Data-driven decision making</li>
+          <li>Reporting outcomes to senior leadership</li>
+        </ul>
+        <div class="tags"><span>PowerPoint</span><span>Excel</span><span>Slides</span><span>Reporting</span></div>
+      </div>
+      <div class="skill-card">
+        <small>Interpersonal</small>
+        <h3>Communication</h3>
+        <ul>
+          <li>Excellent verbal and written skills</li>
+          <li>Public speaking and facilitation</li>
+          <li>Stakeholder and leadership engagement</li>
+          <li>Parent, student, and staff communication</li>
+        </ul>
+        <div class="tags"><span>Verbal</span><span>Written</span><span>Public speaking</span></div>
+      </div>
+      <div class="skill-card">
+        <small>Operations</small>
+        <h3>Organizational Skills</h3>
+        <ul>
+          <li>Multi-task and deadline management</li>
+          <li>Monitoring program engagement</li>
+          <li>Increasing operational transparency</li>
+          <li>Aligning activities with institutional goals</li>
+        </ul>
+        <div class="tags"><span>Operations</span><span>Monitoring</span><span>Transparency</span></div>
+      </div>
+      <div class="skill-card">
+        <small>Media & digital</small>
+        <h3>Digital & Media</h3>
+        <ul>
+          <li>Video coordination and editing</li>
+          <li>Digital marketing fundamentals</li>
+          <li>Educational media production</li>
+          <li>Content organization and publishing</li>
+        </ul>
+        <div class="tags"><span>Video editing</span><span>Digital marketing</span><span>Media</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container section-head">
+      <div><p class="eyebrow">Professional development</p><h2>9 certifications from ERDC and beyond.</h2></div>
+      <p>A consistent commitment to professional growth — from foundational teaching workshops to school leadership programs and digital marketing — reflecting a breadth of knowledge that goes beyond classroom coordination.</p>
+    </div>
+    <div class="container cert-grid">
+      <div class="cert">
+        <b>Parhna, Parhana aur Drama Workshop</b>
+        <p>ERDC · 2016</p>
+      </div>
+      <div class="cert">
+        <b>How a Child Becomes a Writer Workshop</b>
+        <p>ERDC · 2016</p>
+      </div>
+      <div class="cert">
+        <b>Professional Teachers Certificate Course</b>
+        <p>ERDC · 2017 · 6 months</p>
+      </div>
+      <div class="cert">
+        <b>Strategic School Leadership Program</b>
+        <p>ERDC · 2017</p>
+      </div>
+      <div class="cert">
+        <b>Club Instead of Classrooms Workshop</b>
+        <p>ERDC · 2017</p>
+      </div>
+      <div class="cert">
+        <b>The Art of Public Speaking Workshop</b>
+        <p>ERDC · 2018</p>
+      </div>
+      <div class="cert">
+        <b>Algebra through Experiential Learning Workshop</b>
+        <p>ERDC · 2018</p>
+      </div>
+      <div class="cert">
+        <b>Teaching Science to Nature Creativity Workshop</b>
+        <p>ERDC · 2018</p>
+      </div>
+      <div class="cert">
+        <b>Digital Marketing</b>
+        <p>Eureka</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container section-head">
+      <div><p class="eyebrow">Academic background</p><h2>Masters in Education.</h2></div>
+      <p>Formal academic grounding in education theory, curriculum design, and institutional leadership — complementing seven years of practical experience in the field.</p>
+    </div>
+    <div class="container">
+      <div class="card" style="max-width:560px;">
+        <p class="eyebrow" style="margin-bottom:.5rem;">2020 — 2023</p>
+        <h3 style="font-family:var(--serif);font-size:1.5rem;letter-spacing:-.03em;">Masters in Education (M.Ed)</h3>
+        <p>University of Karachi · Karachi, Pakistan</p>
+        <div class="tags"><span>Education theory</span><span>Curriculum</span><span>Leadership</span><span>Research</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section id="proof">
+    <div class="container section-head">
+      <div><p class="eyebrow">Why choose me</p><h2>Coordination depth plus classroom execution.</h2></div>
+      <p>The strength of this profile is the combination: program management experience, active classroom teaching, a Masters in Education, and 9 professional certifications — all applied across four institutions over seven years.</p>
+    </div>
+    <div class="container proof-grid">
+      <div class="proof">
+        <b>Institutional breadth</b>
+        <p>Experience across four different schools and educational organizations — each with different structures, student needs, and program requirements.</p>
+      </div>
+      <div class="proof">
+        <b>Teaching + coordination</b>
+        <p>Not just an administrator — an active classroom teacher. This dual experience gives me deeper insight into curriculum, students, and school operations.</p>
+      </div>
+      <div class="proof">
+        <b>Professional development</b>
+        <p>9 certifications from ERDC and Eureka covering leadership, pedagogy, public speaking, experiential learning, and digital marketing.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- CONTACT -->
+<section class="contact-section" style="padding:72px 0;">
+  <div class="container section-head">
+    <div><p class="eyebrow" style="color:rgba(255,255,255,.52);">Contact</p><h2 style="color:#fff;">Let's connect and build something great.</h2></div>
+    <p style="color:rgba(255,255,255,.68);">Open to Program Coordinator roles, educational leadership positions, curriculum design projects, and school management opportunities across Karachi and beyond.</p>
+  </div>
+  <div class="container contact-grid">
+    <a class="contact-card" href="mailto:hussaini.syedhammad@gmail.com">
+      <small>Email</small>
+      <b>hussaini.syedhammad@gmail.com</b>
+    </a>
+    <a class="contact-card" href="tel:+923360355350">
+      <small>Phone / WhatsApp</small>
+      <b>+92 336 035 5350</b>
+    </a>
+    <a class="contact-card" href="#">
+      <small>Location</small>
+      <b>B-19 Block-P, Hussain 'D' Silva Town, North Nazimabad, Karachi</b>
+    </a>
+    <a class="contact-card" href="#">
+      <small>Available for</small>
+      <b>Program Coordinator · Educational Leadership · Curriculum Design</b>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© 2026 Syed Hammad Ullah Hussaini · Program Coordinator Portfolio · Karachi, Pakistan</div>
+</footer>
+
+</body>
+</html>

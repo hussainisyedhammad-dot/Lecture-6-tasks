@@ -1,0 +1,309 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --c1:#534AB7;--c1l:#EEEDFE;--c1d:#3C3489;--c1b:#AFA9EC;
+  --c2:#1D9E75;--c2l:#E1F5EE;--c2d:#085041;--c2b:#5DCAA5;
+  --c3:#D85A30;--c3l:#FAECE7;--c3d:#712B13;--c3b:#F0997B;
+  --c4:#D4537E;--c4l:#FBEAF0;--c4d:#72243E;--c4b:#ED93B1;
+  --c5:#BA7517;--c5l:#FAEEDA;--c5d:#633806;--c5b:#EF9F27;
+}
+body{font-family:var(--font-sans)}
+.port{max-width:680px}
+
+.hero{padding:36px 0 28px}
+.hero-top{display:flex;align-items:flex-start;gap:20px;margin-bottom:20px}
+.avatar{width:68px;height:68px;border-radius:50%;background:var(--c1l);border:2px solid var(--c1b);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:500;color:var(--c1d);flex-shrink:0}
+.hero-info{flex:1}
+.hero-name{font-size:32px;font-weight:500;color:var(--text-primary);line-height:1.1;letter-spacing:-0.3px}
+.hero-role{font-size:15px;color:var(--c1d);font-weight:500;margin-top:4px;display:flex;align-items:center;gap:6px}
+.hero-loc{font-size:13px;color:var(--text-secondary);margin-top:4px;display:flex;align-items:center;gap:4px}
+.hero-bio{font-size:14px;color:var(--text-secondary);line-height:1.7;margin-bottom:20px;max-width:560px}
+.hero-pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:20px;font-size:12px;font-weight:500;border:0.5px solid}
+.pill-p{background:var(--c1l);color:var(--c1d);border-color:var(--c1b)}
+.pill-t{background:var(--c2l);color:var(--c2d);border-color:var(--c2b)}
+.pill-o{background:var(--c3l);color:var(--c3d);border-color:var(--c3b)}
+.pill-pk{background:var(--c4l);color:var(--c4d);border-color:var(--c4b)}
+.pill-a{background:var(--c5l);color:var(--c5d);border-color:var(--c5b)}
+.hero-actions{display:flex;gap:9px;flex-wrap:wrap}
+.btn-main{padding:8px 18px;border-radius:var(--radius);font-size:13px;font-weight:500;cursor:pointer;border:none;background:var(--c1);color:#fff;font-family:var(--font-sans);transition:background .15s;display:inline-flex;align-items:center;gap:6px}
+.btn-main:hover{background:var(--c1d)}
+.btn-out{padding:8px 18px;border-radius:var(--radius);font-size:13px;cursor:pointer;border:0.5px solid var(--border-strong);background:transparent;color:var(--text-primary);font-family:var(--font-sans);display:inline-flex;align-items:center;gap:6px;transition:background .15s}
+.btn-out:hover{background:var(--surface-1)}
+
+.divider{height:0.5px;background:var(--border);margin:4px 0}
+.sec-label{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-bottom:14px}
+
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:28px}
+.stat{background:var(--surface-1);border-radius:12px;padding:14px 12px;border:0.5px solid var(--border);text-align:center}
+.stat-n{font-size:24px;font-weight:500;margin-bottom:3px}
+.stat-l{font-size:11px;color:var(--text-secondary);line-height:1.4}
+
+.exp-list{margin-bottom:8px}
+.exp-item{display:flex;gap:14px;padding:14px 0;border-bottom:0.5px solid var(--border)}
+.exp-item:last-child{border-bottom:none}
+.exp-left{display:flex;flex-direction:column;align-items:center;gap:4px}
+.exp-dot{width:11px;height:11px;border-radius:50%;flex-shrink:0}
+.exp-line{width:1.5px;flex:1;min-height:20px;background:var(--border)}
+.exp-body{flex:1;padding-bottom:4px}
+.exp-role{font-size:14px;font-weight:500;color:var(--text-primary)}
+.exp-co{font-size:13px;color:var(--text-secondary);margin-top:1px}
+.exp-date{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:var(--text-muted);margin-top:3px;margin-bottom:7px}
+.exp-points{list-style:none;margin:0;padding:0}
+.exp-points li{font-size:13px;color:var(--text-secondary);line-height:1.6;padding:2px 0;display:flex;gap:7px}
+.exp-points li::before{content:'→';color:var(--c1);flex-shrink:0;font-size:12px;margin-top:2px}
+
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px}
+.skill-card{background:var(--surface-1);border-radius:12px;border:0.5px solid var(--border);padding:14px 15px}
+.skill-card-title{font-size:12px;font-weight:500;color:var(--text-secondary);margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.skill-tag{display:inline-block;margin:3px 3px 0 0;padding:3px 9px;border-radius:20px;font-size:12px;border:0.5px solid}
+
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:28px}
+.cert-card{background:var(--surface-2);border:0.5px solid var(--border);border-radius:10px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start}
+.cert-icon{width:30px;height:30px;border-radius:var(--radius);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px}
+.cert-title{font-size:12px;font-weight:500;color:var(--text-primary);line-height:1.4}
+.cert-org{font-size:11px;color:var(--text-muted);margin-top:2px}
+
+.contact-row{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:36px}
+.contact-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:var(--radius);border:0.5px solid var(--border-strong);font-size:13px;color:var(--text-primary);background:var(--surface-2);cursor:pointer;text-decoration:none;transition:background .15s}
+.contact-chip:hover{background:var(--surface-1)}
+</style>
+
+<h2 class="sr-only">Portfolio of Syed Hammad Ullah Hussaini — Program Coordinator with education background</h2>
+
+<div class="port">
+
+  <div class="hero">
+    <div class="hero-top">
+      <div class="avatar">SH</div>
+      <div class="hero-info">
+        <div class="hero-name">Syed Hammad Ullah Hussaini</div>
+        <div class="hero-role"><i class="ti ti-briefcase" aria-hidden="true" style="font-size:14px"></i> Program Coordinator</div>
+        <div class="hero-loc"><i class="ti ti-map-pin" aria-hidden="true" style="font-size:13px"></i> North Nazimabad, Karachi</div>
+      </div>
+    </div>
+
+    <div class="hero-bio">
+      Experienced Program Coordinator with a strong background in managing educational programs, organizing curricular and extracurricular events, and teaching at secondary level. Skilled at monitoring operations, increasing transparency, and delivering results to senior leadership — with 7+ years across schools and academic institutions.
+    </div>
+
+    <div class="hero-pills">
+      <span class="pill pill-p"><i class="ti ti-calendar-event" aria-hidden="true" style="font-size:12px"></i> Program management</span>
+      <span class="pill pill-t"><i class="ti ti-school" aria-hidden="true" style="font-size:12px"></i> Education</span>
+      <span class="pill pill-o"><i class="ti ti-book" aria-hidden="true" style="font-size:12px"></i> Curriculum design</span>
+      <span class="pill pill-pk"><i class="ti ti-presentation" aria-hidden="true" style="font-size:12px"></i> Presentation</span>
+      <span class="pill pill-a"><i class="ti ti-users" aria-hidden="true" style="font-size:12px"></i> Leadership</span>
+    </div>
+
+    <div class="hero-actions">
+      <button class="btn-main" onclick="sendPrompt('Write a professional cover letter for Syed Hammad Ullah Hussaini, a Program Coordinator with 7+ years experience in education, curriculum design, and event management in Karachi')"><i class="ti ti-sparkles" aria-hidden="true"></i> Generate cover letter ↗</button>
+      <button class="btn-out"><i class="ti ti-mail" aria-hidden="true"></i> Contact me</button>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div style="padding:26px 0 0">
+    <div class="stats-row">
+      <div class="stat">
+        <div class="stat-n" style="color:var(--c1)">7+</div>
+        <div class="stat-l">Years of experience</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n" style="color:var(--c2)">4</div>
+        <div class="stat-l">Organizations served</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n" style="color:var(--c3)">9</div>
+        <div class="stat-l">Certifications earned</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n" style="color:var(--c4)">M.Ed</div>
+        <div class="stat-l">Masters in Education</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div style="padding:26px 0 0">
+    <div class="sec-label">Experience</div>
+    <div class="exp-list">
+
+      <div class="exp-item">
+        <div class="exp-left">
+          <div class="exp-dot" style="background:var(--c1)"></div>
+          <div class="exp-line"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Program Coordinator</div>
+          <div class="exp-co">Al Hamd Public Academy</div>
+          <div class="exp-date"><i class="ti ti-calendar" aria-hidden="true" style="font-size:12px"></i> 2023 — 2024</div>
+          <ul class="exp-points">
+            <li>Planned, developed, and implemented educational programs, enrichment activities, and special events</li>
+            <li>Coordinated academic and extracurricular activities including clubs, sports, and special interest groups</li>
+            <li>Ensured programs aligned with school objectives and educational standards</li>
+            <li>Developed and managed overall program and activities pipeline</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-left">
+          <div class="exp-dot" style="background:var(--c2)"></div>
+          <div class="exp-line"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Program Coordinator</div>
+          <div class="exp-co">Taqwa Schooling System</div>
+          <div class="exp-date"><i class="ti ti-calendar" aria-hidden="true" style="font-size:12px"></i> 2021 — 2023</div>
+          <ul class="exp-points">
+            <li>Organized curricular and non-curricular programs and events</li>
+            <li>Taught English and Urdu to secondary classes</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-left">
+          <div class="exp-dot" style="background:var(--c3)"></div>
+          <div class="exp-line"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Program Coordinator</div>
+          <div class="exp-co">The Enlightening Grammar School</div>
+          <div class="exp-date"><i class="ti ti-calendar" aria-hidden="true" style="font-size:12px"></i> 2018 — 2021</div>
+          <ul class="exp-points">
+            <li>Organized curricular and non-curricular programs and events</li>
+            <li>Taught English and Islamiyat to secondary classes</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-left">
+          <div class="exp-dot" style="background:var(--c4)"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Video Coordinator</div>
+          <div class="exp-co">Educational Resource Development Centre (ERDC)</div>
+          <div class="exp-date"><i class="ti ti-calendar" aria-hidden="true" style="font-size:12px"></i> 2017 — 2018</div>
+          <ul class="exp-points">
+            <li>Coordinated collection and video recording of ERDC programs</li>
+            <li>Video editing and media production</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div style="padding:26px 0 0">
+    <div class="sec-label">Skills</div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-card-title"><i class="ti ti-calendar-event" aria-hidden="true" style="font-size:15px;color:var(--c1)"></i> Program management</div>
+        <span class="skill-tag" style="background:var(--c1l);color:var(--c1d);border-color:var(--c1b)">Event organization</span>
+        <span class="skill-tag" style="background:var(--c1l);color:var(--c1d);border-color:var(--c1b)">Project planning</span>
+        <span class="skill-tag" style="background:var(--c1l);color:var(--c1d);border-color:var(--c1b)">End-to-end delivery</span>
+        <span class="skill-tag" style="background:var(--c1l);color:var(--c1d);border-color:var(--c1b)">Strategy</span>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-title"><i class="ti ti-school" aria-hidden="true" style="font-size:15px;color:var(--c2)"></i> Teaching</div>
+        <span class="skill-tag" style="background:var(--c2l);color:var(--c2d);border-color:var(--c2b)">English</span>
+        <span class="skill-tag" style="background:var(--c2l);color:var(--c2d);border-color:var(--c2b)">Urdu</span>
+        <span class="skill-tag" style="background:var(--c2l);color:var(--c2d);border-color:var(--c2b)">Islamiyat</span>
+        <span class="skill-tag" style="background:var(--c2l);color:var(--c2d);border-color:var(--c2b)">Secondary level</span>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-title"><i class="ti ti-presentation" aria-hidden="true" style="font-size:15px;color:var(--c3)"></i> Tools</div>
+        <span class="skill-tag" style="background:var(--c3l);color:var(--c3d);border-color:var(--c3b)">PowerPoint</span>
+        <span class="skill-tag" style="background:var(--c3l);color:var(--c3d);border-color:var(--c3b)">Google Slides</span>
+        <span class="skill-tag" style="background:var(--c3l);color:var(--c3d);border-color:var(--c3b)">Excel</span>
+        <span class="skill-tag" style="background:var(--c3l);color:var(--c3d);border-color:var(--c3b)">Google Sheets</span>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-title"><i class="ti ti-users" aria-hidden="true" style="font-size:15px;color:var(--c4)"></i> Soft skills</div>
+        <span class="skill-tag" style="background:var(--c4l);color:var(--c4d);border-color:var(--c4b)">Communication</span>
+        <span class="skill-tag" style="background:var(--c4l);color:var(--c4d);border-color:var(--c4b)">Leadership</span>
+        <span class="skill-tag" style="background:var(--c4l);color:var(--c4d);border-color:var(--c4b)">Data-driven</span>
+        <span class="skill-tag" style="background:var(--c4l);color:var(--c4d);border-color:var(--c4b)">Public speaking</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div style="padding:26px 0 0">
+    <div class="sec-label">Education</div>
+    <div style="display:flex;align-items:flex-start;gap:14px;padding:14px 0;margin-bottom:20px">
+      <div style="width:40px;height:40px;border-radius:10px;background:var(--c1l);border:0.5px solid var(--c1b);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+        <i class="ti ti-school" aria-hidden="true" style="font-size:18px;color:var(--c1d)"></i>
+      </div>
+      <div>
+        <div style="font-size:14px;font-weight:500;color:var(--text-primary)">Masters in Education (M.Ed)</div>
+        <div style="font-size:13px;color:var(--text-secondary);margin-top:2px">University of Karachi</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:3px;display:flex;align-items:center;gap:4px"><i class="ti ti-calendar" aria-hidden="true" style="font-size:12px"></i> 2020 — 2023</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div style="padding:26px 0 0">
+    <div class="sec-label">Certifications</div>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c1l)"><i class="ti ti-certificate" aria-hidden="true" style="color:var(--c1d)"></i></div>
+        <div><div class="cert-title">Parhna, Parhana aur Drama workshop</div><div class="cert-org">ERDC · 2016</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c2l)"><i class="ti ti-certificate" aria-hidden="true" style="color:var(--c2d)"></i></div>
+        <div><div class="cert-title">How a child becomes a writer workshop</div><div class="cert-org">ERDC · 2016</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c3l)"><i class="ti ti-certificate" aria-hidden="true" style="color:var(--c3d)"></i></div>
+        <div><div class="cert-title">Professional teachers certificate course (6 months)</div><div class="cert-org">ERDC · 2017</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c4l)"><i class="ti ti-certificate" aria-hidden="true" style="color:var(--c4d)"></i></div>
+        <div><div class="cert-title">Strategic School Leadership Program</div><div class="cert-org">ERDC · 2017</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c5l)"><i class="ti ti-certificate" aria-hidden="true" style="color:var(--c5d)"></i></div>
+        <div><div class="cert-title">Club Instead of Classrooms workshop</div><div class="cert-org">ERDC · 2017</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c1l)"><i class="ti ti-microphone" aria-hidden="true" style="color:var(--c1d)"></i></div>
+        <div><div class="cert-title">The Art of Public Speaking workshop</div><div class="cert-org">ERDC · 2018</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c2l)"><i class="ti ti-math" aria-hidden="true" style="color:var(--c2d)"></i></div>
+        <div><div class="cert-title">Algebra through Experiential Learning workshop</div><div class="cert-org">ERDC · 2018</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c3l)"><i class="ti ti-microscope" aria-hidden="true" style="color:var(--c3d)"></i></div>
+        <div><div class="cert-title">Teaching Science to Nature Creativity workshop</div><div class="cert-org">ERDC · 2018</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:var(--c4l)"><i class="ti ti-device-laptop" aria-hidden="true" style="color:var(--c4d)"></i></div>
+        <div><div class="cert-title">Digital Marketing</div><div class="cert-org">Eureka</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div style="padding:24px 0 0">
+    <div class="sec-label">Contact</div>
+    <div class="contact-row">
+      <a class="contact-chip" href="tel:+923360355350"><i class="ti ti-phone" aria-hidden="true" style="font-size:16px;color:var(--c2)"></i> +92 336 035 5350</a>
+      <a class="contact-chip" href="mailto:hussaini.syedhammad@gmail.com"><i class="ti ti-mail" aria-hidden="true" style="font-size:16px;color:var(--c1)"></i> hussaini.syedhammad@gmail.com</a>
+      <a class="contact-chip"><i class="ti ti-map-pin" aria-hidden="true" style="font-size:16px;color:var(--c3)"></i> North Nazimabad, Karachi</a>
+    </div>
+  </div>
+
+</div>
